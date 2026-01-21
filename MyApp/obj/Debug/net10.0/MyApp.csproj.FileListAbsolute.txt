@@ -12,3 +12,4 @@ C:\Users\vpenmatsa\OneDrive - Microsoft\Desktop\practice c#\MyApp\obj\Debug\net1
 C:\Users\vpenmatsa\OneDrive - Microsoft\Desktop\practice c#\MyApp\obj\Debug\net10.0\MyApp.pdb
 C:\Users\vpenmatsa\OneDrive - Microsoft\Desktop\practice c#\MyApp\obj\Debug\net10.0\MyApp.genruntimeconfig.cache
 C:\Users\vpenmatsa\OneDrive - Microsoft\Desktop\practice c#\MyApp\obj\Debug\net10.0\ref\MyApp.dll
+C:\Users\vpenmatsa\OneDrive - Microsoft\Desktop\practice c#\MyApp\obj\Debug\net10.0\MyApp.sourcelink.json
